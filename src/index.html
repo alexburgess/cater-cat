@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cater.cat</title>
+    <link rel="stylesheet" href="./webawesome/styles/webawesome.css" />
+    <link rel="stylesheet" href="./webawesome/styles/themes/brutalist.css" />
+    <link rel="stylesheet" href="./app.css" />
+    <script
+      type="module"
+      src="./webawesome/webawesome.loader.js"
+      data-webawesome="./webawesome"
+    ></script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body class="app-shell">
+    <wa-page class="app-dashboard" mobile-breakpoint="880" disable-sticky="header subheader aside footer">
+      <header slot="header" class="app-header">
+        <span class="app-title">cater.cat</span>
+        <wa-button size="small" appearance="outlined" data-toggle-nav>Menu</wa-button>
+      </header>
+
+      <div slot="navigation-header" class="menu-header">
+        <h1>Dashboard</h1>
+        <p>Menu and item management</p>
+      </div>
+
+      <nav slot="navigation" class="menu-nav" aria-label="Primary navigation">
+        <button type="button" class="menu-link is-active" data-panel-target="menu-creator">Menu Creator</button>
+        <button type="button" class="menu-link" data-panel-target="item-editor">Item Editor</button>
+        <button type="button" class="menu-link" data-panel-target="settings">Settings</button>
+      </nav>
+
+      <div slot="main-header" class="content-header">
+        <h2 id="panel-title">Menu Creator</h2>
+      </div>
+
+      <main class="content-body" aria-live="polite">
+        <section class="content-panel is-active" data-panel="menu-creator">
+          <wa-card>
+            <h3 slot="header">Menu Creator</h3>
+            <p>Left menu and right content shell is ready. Next step is building the menu-creation workflow.</p>
+          </wa-card>
+        </section>
+
+        <section class="content-panel" data-panel="item-editor">
+          <wa-card>
+            <h3 slot="header">Item Editor</h3>
+            <p>Item management canvas starts here.</p>
+          </wa-card>
+        </section>
+
+        <section class="content-panel" data-panel="settings">
+          <wa-card>
+            <h3 slot="header">Settings</h3>
+            <p>Global configuration will live here.</p>
+          </wa-card>
+        </section>
+      </main>
+    </wa-page>
+  </body>
+</html>

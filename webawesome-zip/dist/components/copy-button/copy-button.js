@@ -1,0 +1,36 @@
+/*! Copyright 2026 Fonticons, Inc. - https://webawesome.com/license */
+import {
+  WaCopyButton
+} from "../../chunks/chunk.ZLOW3C32.js";
+import "../../chunks/chunk.AS62AJ52.js";
+import "../../chunks/chunk.I4T2XIYH.js";
+import "../../chunks/chunk.P5AY4UBB.js";
+import "../../chunks/chunk.WYALOEE6.js";
+import "../../chunks/chunk.OCXPLMDW.js";
+import "../../chunks/chunk.ADZNIDEZ.js";
+import "../../chunks/chunk.IXFCHTNQ.js";
+import "../../chunks/chunk.HOKX4ZNE.js";
+import "../../chunks/chunk.G43BFAJO.js";
+import "../../chunks/chunk.C74WI55N.js";
+import "../../chunks/chunk.HQLDMDWB.js";
+import "../../chunks/chunk.A5GVVG6J.js";
+import "../../chunks/chunk.EXBMUNXF.js";
+import "../../chunks/chunk.4SJJHQXE.js";
+import "../../chunks/chunk.572W6XBT.js";
+import "../../chunks/chunk.ZRLIH7NU.js";
+import "../../chunks/chunk.DMBLITM5.js";
+import "../../chunks/chunk.ESI5P3UH.js";
+import "../../chunks/chunk.PXJQ6MPO.js";
+import "../../chunks/chunk.WOJAFYXB.js";
+import "../../chunks/chunk.U7CMGUQU.js";
+import "../../chunks/chunk.7XLWXJCM.js";
+import "../../chunks/chunk.LOHMEKMF.js";
+import "../../chunks/chunk.EJ26FAU2.js";
+import "../../chunks/chunk.NHRDYRIN.js";
+import "../../chunks/chunk.HZSC5NFZ.js";
+import "../../chunks/chunk.DSSPBSBT.js";
+import "../../chunks/chunk.ESMYIDS7.js";
+import "../../chunks/chunk.7VGCIHDG.js";
+export {
+  WaCopyButton as default
+};

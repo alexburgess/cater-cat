@@ -1,0 +1,17 @@
+/*! Copyright 2026 Fonticons, Inc. - https://webawesome.com/license */
+import {
+  WaTextarea
+} from "../../chunks/chunk.6NO2MHKG.js";
+import "../../chunks/chunk.3RG2KVOD.js";
+import "../../chunks/chunk.KTP2IKLN.js";
+import "../../chunks/chunk.E3UENDF5.js";
+import "../../chunks/chunk.2VJT3P3O.js";
+import "../../chunks/chunk.S7GU24DN.js";
+import "../../chunks/chunk.ROLIHZR6.js";
+import "../../chunks/chunk.N4OG5GND.js";
+import "../../chunks/chunk.U7CMGUQU.js";
+import "../../chunks/chunk.ESMYIDS7.js";
+import "../../chunks/chunk.7VGCIHDG.js";
+export {
+  WaTextarea as default
+};
